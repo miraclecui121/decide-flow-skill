@@ -1,6 +1,6 @@
 # decide-flow-skill
 
-全自动 AI 决策五步法 Skill for Claude Code
+全自动 销售赢单客户 决策五步法 Skill for Claude Code
 
 ## 功能
 
@@ -15,7 +15,7 @@
 
 - "帮我决策"、"做决策"、"决策分析"
 - "全自动决策"、"一键分析"
-- 企业/个人重大决策问题
+- 销售谈客户，重大决策问题
 
 ## API 依赖
 
